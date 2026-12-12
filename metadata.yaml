@@ -1,0 +1,13 @@
+name: astrbot_plugin_image_sender
+display_name: 搜图与发图
+short_desc: 让机器人能上网找图片，并把图片直接发给主人
+desc: 提供 search_images（必应图片搜索）和 send_picture（按网址或本地路径发图）两个工具。
+version: 1.0.0
+author: DSH
+astrbot_version: ">=4.17.0"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - discord
+  - webchat
